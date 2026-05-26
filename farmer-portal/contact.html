@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us & Helplines - Farmer Support Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Farmer<span>Portal</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span>
+      </label>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="crops.html" class="nav-link">Crops</a></li>
+        <li><a href="weather.html" class="nav-link">Weather Tips</a></li>
+        <li><a href="schemes.html" class="nav-link">Government Schemes</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Contact Form & Helplines Layout -->
+  <main class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get in Touch with Our Experts</h2>
+        <p>Submit questions about cultivation issues, regional disease outbreaks, or government scheme eligibility. Our agents will respond within 48 hours.</p>
+      </div>
+
+      <div class="contact-layout">
+        
+        <!-- Left Column: Form -->
+        <section class="contact-form-box">
+          <h3>Send Us a Message</h3>
+          <form onsubmit="return false;">
+            <div class="form-group">
+              <label for="full-name">Your Full Name</label>
+              <input type="text" id="full-name" class="form-control" placeholder="e.g. Ramesh Patel" required>
+            </div>
+            <div class="form-group">
+              <label for="email-address">Email Address (Optional)</label>
+              <input type="email" id="email-address" class="form-control" placeholder="e.g. ramesh@example.com">
+            </div>
+            <div class="form-group">
+              <label for="msg-subject">Subject</label>
+              <input type="text" id="msg-subject" class="form-control" placeholder="e.g. Rice disease question / KCC scheme issue" required>
+            </div>
+            <div class="form-group">
+              <label for="form-message">Describe Your Inquiry</label>
+              <textarea id="form-message" class="form-control" placeholder="Please provide your location, crop type, and details of your question..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-secondary">Submit Inquiry</button>
+          </form>
+        </section>
+
+        <!-- Right Column: Sidebar Contacts & Helplines -->
+        <aside class="contact-sidebar">
+          
+          <!-- Helplines Box -->
+          <div class="sidebar-box">
+            <h3>Official Farmer Helplines</h3>
+            <div class="helpline-item">
+              <h4>Kisan Call Center (Toll-Free)</h4>
+              <p>1800-180-1551</p>
+            </div>
+            <div class="helpline-item">
+              <h4>Ministry of Agriculture Support</h4>
+              <p>011-23383309</p>
+            </div>
+            <div class="helpline-item">
+              <h4>Soil Testing Coordination Center</h4>
+              <p>1800-425-4033</p>
+            </div>
+          </div>
+
+          <!-- Social Media Icons Box -->
+          <div class="sidebar-box">
+            <h3>Follow Our Community</h3>
+            <p style="font-size: 0.9rem; margin-bottom: 1rem;">Stay connected for crop tips, events, and community news.</p>
+            <div class="social-icons-box">
+              <a href="#" class="social-icon" aria-label="Facebook Link" onclick="return false;">FB</a>
+              <a href="#" class="social-icon" aria-label="Twitter Link" onclick="return false;">TW</a>
+              <a href="#" class="social-icon" aria-label="YouTube Link" onclick="return false;">YT</a>
+              <a href="#" class="social-icon" aria-label="WhatsApp Group Link" onclick="return false;">WA</a>
+            </div>
+          </div>
+
+          <!-- CSS Map Placeholder Design -->
+          <div class="sidebar-box">
+            <h3>Headquarters Location</h3>
+            <div class="map-placeholder" aria-label="Map location illustration">
+              <div class="map-content">
+                <div class="map-icon">📍</div>
+                <p style="font-weight: 600; font-size: 0.95rem; color: var(--primary-dark);">National Agricultural Center</p>
+                <p style="font-size: 0.8rem; color: var(--text-muted);">Block B, Pusa Road, New Delhi, 110012</p>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <h3>Farmer<span>Portal</span></h3>
+          <p>Helping rural growers and farmers make informed decisions through simple, verified, and practical information.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="crops.html">Crop Guide</a></li>
+            <li><a href="weather.html">Weather Tips</a></li>
+            <li><a href="schemes.html">Government Schemes</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact & Helplines</h4>
+          <p>📍 National Agricultural Center, Block B, New Delhi</p>
+          <p>📧 support@farmerportal.org</p>
+          <p>📞 National Helpline: 1800-180-1551</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Farmer Support Information Portal. All rights reserved. Designed for student portfolio presentation.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
